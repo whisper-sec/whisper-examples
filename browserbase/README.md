@@ -51,7 +51,8 @@ export WHISPER_PROXY_PASS=...              # the agent's egress bearer (whisper 
 export WHISPER_AGENT_128=2a04:2a01:...     # optional: assert the observed IP equals it
 ```
 
-Don't have an agent yet? `npx whisper-cli create` (or `whisper.agents({op:'register'})` on the
+Don't have an agent yet? Install the CLI with `curl -fsSL https://get.whisper.online | sh`, then
+`whisper create --name my-agent` (or `whisper.agents({op:'register'})` on the
 control plane) provisions one and returns its `/128` + egress credential.
 
 ## Run

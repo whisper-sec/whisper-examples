@@ -40,7 +40,8 @@ handle the `https://user:pass@host:443` proxy form natively, so tier 2 is still 
 `pip install`, zero extra machinery. The bearer lives only in the Modal Secret - never in code,
 never in the image, never in a committed file.
 
-Don't have an agent yet? `npx whisper-cli create` (or `whisper.agents({op:'register'})` on the
+Don't have an agent yet? Install the CLI with `curl -fsSL https://get.whisper.online | sh`, then
+`whisper create --name my-agent` (or `whisper.agents({op:'register'})` on the
 control plane) provisions one and returns its `/128` + egress credential - or, from Python,
 `whisper_id.register("my-agent")` with `WHISPER_API_KEY` set.
 
